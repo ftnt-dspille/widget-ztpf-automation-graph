@@ -2,7 +2,7 @@
   "name": "ztpAutomationGraph",
   "title": "ZTPF Automation Step Graph",
   "subTitle": "Directed graph of a ZTPF device's automation-step run-group, with live status and deep links.",
-  "version": "1.0.47",
+  "version": "1.0.48",
   "published_date": 1748908800,
   "releaseNotes": "The badge no longer reads Running over a finished run: ZTPf leaves a run group's ztpfRunning flag set after the run ends, so a Complete/Fail/Reviewing status now wins over the flag. The heartbeat pulses only the step whose status is Running (it used to fall back to the first unfinished step, and a stopped pulse left the previous step with a frozen thick ring). Every update repaints each step's status, ring colour and heartbeat from the newest read, and a slower older read can no longer overwrite a newer one. New Refresh button in the header re-reads the step statuses immediately and redraws the graph.",
   "development": true,
