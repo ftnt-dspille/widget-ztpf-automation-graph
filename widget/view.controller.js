@@ -4,7 +4,7 @@
    Copyright end */
 // @ts-check
 // VIEW controller. Harness/SOAR resolves the name as `<name><ver>DevCtrl`
-// (ztpAutomationGraph1046DevCtrl); `widget bump` rewrites that suffix -- never
+// (ztpAutomationGraph1047DevCtrl); `widget bump` rewrites that suffix -- never
 // hand-edit it. See KNOWLEDGEBASE.md + plans/sorted-foraging-clarke.md.
 //
 // Mapping rules + the data model live in the typed module widgetAssets/js/
@@ -23,9 +23,9 @@
   "use strict";
   angular
     .module("cybersponse")
-    .controller("ztpAutomationGraph1046DevCtrl", ztpAutomationGraph1046DevCtrl);
+    .controller("ztpAutomationGraph1047DevCtrl", ztpAutomationGraph1047DevCtrl);
 
-  ztpAutomationGraph1046DevCtrl.$inject = [
+  ztpAutomationGraph1047DevCtrl.$inject = [
     "$scope", "config", "$state", "FormEntityService",
     "$http", "$window", "$timeout", "$q",
   ];
@@ -33,7 +33,7 @@
   /** @param {object} $scope @param {object} config @param {object} $state
    *  @param {object} FormEntityService @param {object} $http
    *  @param {object} $window @param {object} $timeout @param {object} $q */
-  function ztpAutomationGraph1046DevCtrl($scope, config, $state, FormEntityService,
+  function ztpAutomationGraph1047DevCtrl($scope, config, $state, FormEntityService,
                                         $http, $window, $timeout, $q) {
     var zg = $window.ztpGraph;
     var STEP_MODULE = "ztpf_device_automation_steps";
@@ -45,7 +45,7 @@
     var STEP_PAGE = 500;
 
     $scope.config = angular.extend(
-      {}, { title: "ZTP Automation Step Graph", pollSeconds: 6, idlePollSeconds: 20,
+      {}, { title: "ZTPF Automation Step Graph", pollSeconds: 6, idlePollSeconds: 20,
             openInNewTab: true,
             orientation: "LR", graphHeight: 380, graphWidth: 0, align: "center",
             blinkCurrent: true, nodeStyle: "chip" },
