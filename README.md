@@ -1,4 +1,4 @@
-# ZTP Automation Step Graph Widget
+# ZTPF Automation Step Graph Widget
 
 FortiSOAR View Panel widget for `ztpf_devices`. Renders a Cytoscape.js
 directed node graph of the device's `ztpf_device_automation_steps` (latest

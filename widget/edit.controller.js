@@ -9,7 +9,7 @@
 (function () {
   angular
     .module("cybersponse")
-    .controller("editZtpAutomationGraph1046DevCtrl", editZtpAutomationGraph1046DevCtrl);
+    .controller("editZtpAutomationGraph1047DevCtrl", editZtpAutomationGraph1047DevCtrl);
 
   // MUST inject `config` -- the host passes the SAVED widget config in as this
   // dependency, NOT via $scope inheritance. Reading `$scope.config` here instead
@@ -17,12 +17,12 @@
   // modal with a fresh object, so the user's saved choices never round-trip.
   // Bind the injected object with angular.extend(defaults, config) so defaults
   // fill only the gaps and existing values survive. (lint: edit-config-inject)
-  editZtpAutomationGraph1046DevCtrl.$inject = ["$scope", "$uibModalInstance", "config"];
+  editZtpAutomationGraph1047DevCtrl.$inject = ["$scope", "$uibModalInstance", "config"];
 
-  function editZtpAutomationGraph1046DevCtrl($scope, $uibModalInstance, config) {
+  function editZtpAutomationGraph1047DevCtrl($scope, $uibModalInstance, config) {
     // Defaults fill only missing keys; saved values (incl. orientation/graphHeight) win.
     $scope.config = angular.extend(
-      {}, { title: "ZTP Automation Step Graph", pollSeconds: 6, openInNewTab: true,
+      {}, { title: "ZTPF Automation Step Graph", pollSeconds: 6, openInNewTab: true,
             orientation: "LR", graphHeight: 380, graphWidth: 0, align: "center",
             blinkCurrent: true, nodeStyle: "chip" },
       config || {});
